@@ -6,4 +6,4 @@ The playable web build of Hearthvale, a cozy portrait-first life sim made in God
 
 This repository only holds the exported game. It is updated automatically from the private project repository; don't edit files here by hand.
 
-Environment art: Honeyfield by its author, CC0.
+Environment art: the Honeyfield pack (CC0 1.0, public domain).
